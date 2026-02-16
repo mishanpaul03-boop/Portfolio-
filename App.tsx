@@ -1,3 +1,4 @@
+import Skills from './components/Skills';
 
 import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
